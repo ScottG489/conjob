@@ -1,4 +1,4 @@
-FROM eclipse-temurin:25@sha256:ce2ef9d2d67a68de5e196d4de9d743327c44a10b57fe02ec39f572c652cacfd3
+FROM eclipse-temurin:25@sha256:eb239215d8ac266fa3bee3a79b24274dcfb53ce7e762d24d2147685435b1aaec
 
 COPY build/install/conjob /opt/conjob
 COPY default-config.yml /opt/app/config.yml
