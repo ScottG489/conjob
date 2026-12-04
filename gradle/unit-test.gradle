@@ -26,7 +26,7 @@ dependencies {
     unitTestAnnotationProcessor 'org.projectlombok:lombok:1.18.48'
     unitTestCompileOnly 'org.projectlombok:lombok:1.18.48'
 
-    unitTestImplementation "org.mockito:mockito-core:5.23.0"
+    unitTestImplementation "org.mockito:mockito-core:5.25.0"
     unitTestImplementation 'org.mockito:mockito-inline:5.2.0'
     unitTestImplementation platform('org.junit:junit-bom:6.1.3')
     unitTestImplementation 'org.junit.jupiter:junit-jupiter'
