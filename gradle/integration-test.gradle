@@ -24,7 +24,7 @@ dependencies {
     integrationTestRuntimeOnly 'org.junit.platform:junit-platform-launcher'
     integrationTestImplementation 'org.hamcrest:hamcrest:3.0'
     integrationTestImplementation "net.jqwik:jqwik:${integrationTestJqwikVersion}"
-    integrationTestImplementation 'io.rest-assured:rest-assured:6.0.0'
+    integrationTestImplementation 'io.rest-assured:rest-assured:7.0.0'
 }
 
 task jacocoIntegrationTestReport(type: JacocoReport) {
